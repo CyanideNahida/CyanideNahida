@@ -1,41 +1,36 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+    <img src="./assets/hero-dark.svg" alt="Cyanide — AI Tooling · Local-First Craft · Visual & Audio Experiments" width="100%" />
+  </picture>
+</p>
+
 <div align="center">
 
-# Cyanide
-
-**AI Tooling · Local-First Craft · Visual & Audio Experiments**
-
-在折腾 AI 工作流、零侵入桌面改造与视觉剪辑。  
+在折腾 AI 工作流、零侵入桌面改造与视觉音频实验。<br />
 偏爱零依赖、纯本地、克制且有触感的小工具。
 
-[Blog](https://cyanide-blog.surge.sh) · [Reverb Lab](https://cyanide-blog.surge.sh/Reverb) · [Hakimi Universe](https://github.com/CyanideNahida/Hakimi-Universe)
+[Hakimi Universe](https://github.com/CyanideNahida/Hakimi-Universe)
 
 </div>
 
----
+<br />
 
 ### Featured · 正在打磨
 
 #### [Hakimi Universe](https://github.com/CyanideNahida/Hakimi-Universe)
-> 为 **Antigravity Desktop** 打造的 Zero-ASAR 暗金星轨 / 1-Bit 像素终端皮肤与效率套件。  
-> 不改写 `app.asar`、0 第三方运行时依赖、内置 5 个高频效率模块与纯本地宇宙航行日志。
+
+> 为 **Antigravity Desktop** 打造的 Zero-ASAR 暗金星轨 / 1-Bit 像素终端皮肤与交互套件。<br />
+> 不改写 `app.asar`、0 第三方运行时依赖，内置 6 套元素色板、7 幕点阵终端与 7 大效率模块，支持 Release 一键安装。
 
 <p align="center">
   <a href="https://github.com/CyanideNahida/Hakimi-Universe">
-    <img src="https://raw.githubusercontent.com/CyanideNahida/Hakimi-Universe/main/docs/screenshots/pixel-live-preview.png" alt="Hakimi Universe 1-Bit Pixel Live Preview" width="88%" />
+    <img src="https://raw.githubusercontent.com/CyanideNahida/Hakimi-Universe/main/docs/screenshots/helium-stage.png" alt="Hakimi Universe Orbital Stage Preview" width="92%" />
   </a>
 </p>
 
----
-
-### Projects · 作品清单
-
-| 项目 | 简介 | 特点 |
-| :--- | :--- | :--- |
-| **[Hakimi Universe](https://github.com/CyanideNahida/Hakimi-Universe)** | Antigravity 星轨终端皮肤与 Boost 效率套件 | `Zero-ASAR` · `1-Bit Pixel` · `0 Deps` |
-| **[Reverb Lab](https://cyanide-blog.surge.sh/Reverb)** | 浏览器端水下大厅混响实验室，拖入音频即刻试听 | `Web Audio` · `Local-Only` · `No Upload` |
-| **[Cyanide Blog](https://cyanide-blog.surge.sh)** ([源码](https://github.com/CyanideNahida/cyanide-site) · [镜像](https://cyanidenahida.github.io/cyanide-site/)) | 个人站点，Notion 写作，笔记与实验归档 | `Static` · `Zero Build` · `0 Deps` |
-
----
+<br />
 
 ### Craft · 折腾原则
 
