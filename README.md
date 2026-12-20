@@ -18,17 +18,3 @@
     <img src="https://raw.githubusercontent.com/CyanideNahida/Hakimi-Universe/main/docs/screenshots/helium-stage.png" alt="Hakimi Universe Orbital Stage Preview" width="92%" />
   </a>
 </p>
-
-<br />
-
-### Craft · 折腾原则
-
-```text
-01 / LOCAL-FIRST     优先纯本地处理、零上传、零第三方运行时依赖
-02 / NON-INVASIVE    能热注入就不拆包，随时可回退、不污染宿主环境
-03 / TACTILE UI      死磕 1-Bit 抖动、WebAudio 触感音与亚像素对齐
-```
-
-<div align="right">
-<sub>Avatar &amp; visuals feature Nahida (纳西妲).</sub>
-</div>
