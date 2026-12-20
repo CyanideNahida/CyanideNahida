@@ -6,17 +6,6 @@
   </picture>
 </p>
 
-<div align="center">
-
-在折腾 AI 工作流、零侵入桌面改造与视觉音频实验。<br />
-偏爱零依赖、纯本地、克制且有触感的小工具。
-
-[Hakimi Universe](https://github.com/CyanideNahida/Hakimi-Universe)
-
-</div>
-
-<br />
-
 ### Featured · 正在打磨
 
 #### [Hakimi Universe](https://github.com/CyanideNahida/Hakimi-Universe)
