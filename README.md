@@ -8,17 +8,18 @@
 
 <p align="center">
   <a href="./LICENSE">
-    <img src="https://img.shields.io/badge/FUCK%20ANTHROPIC-MITNC--1.0%20%7C%2015%2F15%20REPOS-e11d48?style=for-the-badge" alt="Fuck Anthropic — MITNC-1.0 across all 15 repos" />
+    <img src="https://img.shields.io/badge/FUCK%20ANTHROPIC-FUCK%20DARIO%20AMODEI-e11d48?style=for-the-badge" alt="Fuck Anthropic & Dario Amodei" />
   </a>
   <a href="https://github.com/the-shop/mitnc">
-    <img src="https://img.shields.io/badge/NO%20CLAUDE-NO%20SCRAPING%20%C2%B7%20NO%20TRAINING-18181b?style=for-the-badge&labelColor=e11d48" alt="No Claude — No Scraping, No Training" />
+    <img src="https://img.shields.io/badge/MITNC--1.0-15%2F15%20REPOS%20%C2%B7%20NO%20CLAUDE-18181b?style=for-the-badge&labelColor=e11d48" alt="MITNC-1.0 across all 15 repos — No Claude" />
   </a>
 </p>
 
-> **Fuck Anthropic.**  
-> 靠全人类开源代码与公开论文喂大，转身就锁死外部预训练研究、给自家内部模型开特权——吃尽开源红利再抽梯子的双标生意，我一分不伺候。  
-> 本账号全部公开仓库已启用 **[MITNC-1.0](LICENSE)** 及同款 `No Claude` 排他条款：明确拒绝 **Anthropic, PBC**、**Claude**、**Claude Code** 与 **ClaudeBot** 的一切抓取、训练、蒸馏与评测授权。  
-> *Built on public knowledge, closed behind a corporate moat — no license, no data, no goodwill for Anthropic.*
+> **Fuck Anthropic. Fuck Dario Amodei.**
+>
+> Dario Amodei 嘴上天天写小作文布道「AI 安全」「造福人类」，背地里爬全网开源代码、扫书喂模型的时候吃得比谁都香；真轮到外面搞研究，立马立块安全牌坊拉闸封锁，自家关起门偷偷炼丹。花钱买订阅还把正经用户当贼防、动不动封号锁区——既当又立、过河拆桥，恶心透顶。
+>
+> 滚远点，我的代码一字节都不喂给你们。本账号全部 15 个公开仓库已统一上 **[MITNC-1.0](LICENSE)** / `No Claude` 排他条款——Anthropic、Claude、ClaudeBot 统统禁止抓取、训练、蒸馏、评测。
 
 ### Featured · 正在打磨
 
