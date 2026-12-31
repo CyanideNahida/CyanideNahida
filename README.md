@@ -6,6 +6,20 @@
   </picture>
 </p>
 
+<p align="center">
+  <a href="./LICENSE">
+    <img src="https://img.shields.io/badge/FUCK%20ANTHROPIC-MITNC--1.0%20%7C%2015%2F15%20REPOS-e11d48?style=for-the-badge" alt="Fuck Anthropic — MITNC-1.0 across all 15 repos" />
+  </a>
+  <a href="https://github.com/the-shop/mitnc">
+    <img src="https://img.shields.io/badge/NO%20CLAUDE-NO%20SCRAPING%20%C2%B7%20NO%20TRAINING-18181b?style=for-the-badge&labelColor=e11d48" alt="No Claude — No Scraping, No Training" />
+  </a>
+</p>
+
+> **Fuck Anthropic.**  
+> 靠全人类开源代码与公开论文喂大，转身就锁死外部预训练研究、给自家内部模型开特权——吃尽开源红利再抽梯子的双标生意，我一分不伺候。  
+> 本账号全部公开仓库已启用 **[MITNC-1.0](LICENSE)** 及同款 `No Claude` 排他条款：明确拒绝 **Anthropic, PBC**、**Claude**、**Claude Code** 与 **ClaudeBot** 的一切抓取、训练、蒸馏与评测授权。  
+> *Built on public knowledge, closed behind a corporate moat — no license, no data, no goodwill for Anthropic.*
+
 ### Featured · 正在打磨
 
 #### [Hakimi Universe](https://github.com/CyanideNahida/Hakimi-Universe) · `v2.0.0-beta.1`
