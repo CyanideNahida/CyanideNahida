@@ -23,12 +23,12 @@
 
 ### Featured · 正在打磨
 
-#### [Hakimi Universe](https://github.com/CyanideNahida/Hakimi-Universe) · `v2.0.0-beta.1`
+#### [Hakimi Universe](https://github.com/CyanideNahida/Hakimi-Universe) · `v2.1.0`
 
 > 为 **Antigravity Desktop** 打造的 Zero-ASAR 模块化星轨终端皮肤与高效交互套件。<br />
-> 零改写 `app.asar`、0 第三方运行时依赖、按需懒加载分片架构（首注减负 136 KB、空闲 0 FPS），支持 Release 一键安装与热更新。
+> 零改写 `app.asar`、0 第三方运行时依赖、12 份 SHA-256 校验懒加载分片架构（首注 JS 再瘦身 300 KB 至 ~674 KB、后台失焦零重绘与空闲 0 FPS），支持 Release 一键安装与热更新。
 
-- **Hakimi Orbit 视觉皮肤**：6 套化学元素色板（含 `[He]` 氦辉桃与 `[Px]` 电子墨水 / 工程蓝图双极性，共 7 种 WCAG 校色模式）、7 幕双层点阵 Canvas 终端影院、21 张真 RGBA 联动立绘与浅色宿主护盾。
+- **Hakimi Orbit 视觉皮肤**：6 套化学元素色板（含 `[He]` 氦辉桃与 `[Px]` 电子墨水 / 工程蓝图双极性，共 7 种 WCAG 校色模式）、**色板跟随当前模型自动联动**、**100%/125%+ 双轴自适应排版与容器流式布局**、7 幕双层点阵 Canvas 终端影院、21 张真 RGBA 联动立绘与浅色宿主护盾。
 - **Hakimi Boost 九大效率模块**：
   - **星轨航道工作台（`Alt+G`）**：全历史提问目录速搜（自动标注上下文压缩节点）、`Alt+↑/↓` 声呐瞬跳、一键收起步骤与 48+ 行代码块吸顶折叠；
   - **星轨流式质感 & 脉冲灯带**：原生 `CSS.highlights` 5 阶丝绒墨迹显色、GPU 平滑光标、侧边栏多会话运行/待审批微光与生成态 `1px` 输入框内壁扫光；
